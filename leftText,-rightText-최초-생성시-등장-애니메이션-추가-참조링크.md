@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/26724964/how-to-animate-recyclerview-items-when-they-appear
