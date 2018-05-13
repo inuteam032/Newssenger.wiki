@@ -1,1 +1,1 @@
-#INU Capstone Design — 032 [Newssenger]
+# INU Capstone Design — 032 [Newssenger]
